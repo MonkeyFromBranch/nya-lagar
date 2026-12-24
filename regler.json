@@ -1,0 +1,1070 @@
+{
+ "schema": 1,
+ "status": {
+  "uppdaterad": "2026-12-24",
+  "veckaRubrik": "Elstöd till hushållen, klubbad budget och nya Rysslandssanktioner",
+  "veckaText": "Hushåll får elstöd för oktober till december utan att ansöka, men förordningen börjar gälla först i februari. Riksdagen har avslutat budgetarbetet för 2027. EU har infört nya sanktioner mot Ryssland och Belarus, och de gäller redan.",
+  "manadRubrik": "Nya regler om abort, bostadsrätt och osäker programvara vid nyår",
+  "manadText": "Mycket börjar gälla den 1 januari: abort kan göras i hemmet, brott kan kosta dig bostadsrätten och tillverkare får ansvar för skador av osäker programvara. EU har antagit sin stora läkemedelsreform och stärkt resenärers rätt till återbetalning, men de reglerna dröjer.",
+  "euAntalVecka": 49,
+  "euAntalManad": 142
+ },
+ "regler": [
+  {
+   "id": "eu-2026-2859",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Företag och arbete",
+   "vikt": 2,
+   "datum": "2026-12-23",
+   "galler": "2026-12-26",
+   "gallerText": "Från 26 december 2026 till och med 1 januari 2032",
+   "kort": "Ombud för förpackningar",
+   "titel": "Små företag slipper ombud för förpackningar i andra EU-länder",
+   "text": "Den som säljer förpackade varor till ett annat EU-land ska egentligen utse ett ombud där som sköter producentansvaret. Kravet pausas för företag i EU som levererar mindre än ett ton förpackningar per år till landet. Övriga skyldigheter för förpackningar finns kvar.",
+   "beror": "Små företag och e-handlare som säljer till andra EU-länder",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2859",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2859/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2824",
+   "land": "EU",
+   "typ": "EU-direktiv",
+   "amne": "Företag och arbete",
+   "vikt": 2,
+   "datum": "2026-12-22",
+   "galler": "2028-04-13",
+   "gallerText": "I svensk rätt senast 13 april 2028",
+   "kort": "Lättnader för växande bolag",
+   "titel": "Växande företag får behålla vissa lättnader",
+   "text": "Lättnader på värdepappersmarknaden och stöd till samhällsviktiga företag, som hittills gällt små och medelstora företag, utvidgas till en ny grupp: små midcapföretag. På börsområdet är det bolag med ett börsvärde mellan 200 miljoner och 1 miljard euro.",
+   "beror": "Medelstora bolag som växer, och tillväxtmarknader",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2824",
+     "url": "https://eur-lex.europa.eu/eli/dir/2026/2824/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "se-budget-2027",
+   "land": "SE",
+   "typ": "Riksdagsbeslut",
+   "amne": "Skatt och ekonomi",
+   "vikt": 3,
+   "datum": "2026-12-21",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Statsbudgeten 2027",
+   "titel": "Statens budget för 2027 är klar",
+   "text": "Riksdagen avslutade budgetarbetet den 21 december. Enligt rambeslutet beräknas utgifterna till 1 602,7 miljarder kronor och inkomsterna till 1 407,4 miljarder, alltså ett underskott på 195,3 miljarder. Försvar och krisberedskap får 235 miljarder, varav 40 miljarder till Ukraina. Energistödet blev 2 miljarder högre än regeringen föreslog.",
+   "beror": "Alla, via skatter, bidrag och offentlig verksamhet",
+   "lankar": [
+    {
+     "namn": "Sammanställning FiU10",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01fiu10/"
+    },
+    {
+     "namn": "Rambeslut FiU1",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01fiu1/"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2822",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Handel och sanktioner",
+   "vikt": 1,
+   "datum": "2026-12-21",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Tullkvoter",
+   "titel": "Nya tullkvoter för varor som det är brist på i EU",
+   "text": "Listan över jordbruks- och industriprodukter som får importeras med sänkt eller ingen tull uppdateras. Fyra nya kvoter öppnas, några ändras och tre stängs.",
+   "beror": "Importörer och tillverkande industri",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2822",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2822/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2699",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Rätt och trygghet",
+   "vikt": 2,
+   "datum": "2026-12-21",
+   "galler": "2029-08-01",
+   "gallerText": "Från 1 augusti 2029, enstaka delar tidigare",
+   "kort": "Skydd för vuxna",
+   "titel": "Skydd för vuxna som behöver stöd ska gälla över gränserna",
+   "text": "EU får gemensamma regler för vuxna som inte själva kan ta till vara sina intressen. De avgör vilket lands domstol som beslutar, vilket lands lag som gäller och att beslut erkänns i andra länder. Det spelar roll när någon flyttar eller äger bostad utomlands.",
+   "beror": "Personer med nedsatt beslutsförmåga, anhöriga och ställföreträdare",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2699",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2699/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2825",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Miljö och energi",
+   "vikt": 2,
+   "datum": "2026-12-18",
+   "galler": "2026-12-19",
+   "gallerText": "Gäller sedan 19 december 2026",
+   "kort": "Metankrav skjuts upp",
+   "titel": "Metankraven på importerad olja och gas skjuts upp till 2030",
+   "text": "Importörer skulle från 1 januari 2027 visa att utsläppen av metan mäts lika noga utanför EU som inom unionen. Nu behöver de göra det först den 31 maj 2030. EU motiverar det med höga energipriser och ett osäkert läge.",
+   "beror": "Importörer och producenter av olja, naturgas och kol",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2825",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2825/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2236",
+   "land": "SE",
+   "typ": "Förordning",
+   "amne": "Miljö och energi",
+   "vikt": 3,
+   "datum": "2026-12-17",
+   "galler": "2027-02-02",
+   "gallerText": "Från 2 februari 2027",
+   "kort": "Elstöd",
+   "titel": "Hushåll får elstöd för oktober till december",
+   "text": "Du behöver inte ansöka. För oktober får elområde 4 stöd med 7 öre per kWh. För november är stödet 35 öre i elområde 3 och 114 öre i elområde 4. För december kan alla elområden få stöd: skillnaden mellan månadens snittpris och 150 öre, om snittpriset är högre än så. Stödet räknas på 90 procent av förbrukningen, och den del som överstiger 5 000 kWh räknas inte.",
+   "beror": "Hushåll med elavtal, elnätsföretag och Försäkringskassan",
+   "lankar": [
+    {
+     "namn": "SFS 2026:2236",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2236/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2215",
+   "land": "SE",
+   "typ": "Förordning",
+   "amne": "Företag och arbete",
+   "vikt": 1,
+   "datum": "2026-12-17",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Ny redovisningsmyndighet",
+   "titel": "Bokföringsnämnden går upp i en ny myndighet",
+   "text": "Bokföringsnämndens uppgifter flyttas till Revisorsinspektionen, som byter namn till Myndigheten för redovisning och revision. Där samlas ansvaret för god redovisningssed och tillsynen över revisorer.",
+   "beror": "Företag, redovisningskonsulter och revisorer",
+   "lankar": [
+    {
+     "namn": "SFS 2026:2215",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2215/"
+    },
+    {
+     "namn": "Riksdagens beslut NU7",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01nu7/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2191",
+   "land": "SE",
+   "typ": "Ny lag",
+   "amne": "Rätt och trygghet",
+   "vikt": 1,
+   "datum": "2026-12-17",
+   "galler": "2027-02-01",
+   "gallerText": "Från 1 februari 2027",
+   "kort": "Brottmål över gränser",
+   "titel": "Brottmål kan flyttas mellan EU-länder",
+   "text": "Lagen gör att Sverige kan använda EU:s gemensamma regler för att föra över ett brottmål till ett annat medlemsland. Åklagare ansöker, och åtal får inte väckas i Sverige medan ansökan prövas.",
+   "beror": "Åklagare, misstänkta och brottsoffer i ärenden över gränser",
+   "lankar": [
+    {
+     "namn": "SFS 2026:2191",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2191/"
+    },
+    {
+     "namn": "Riksdagens beslut JuU4",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01juu4/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2175",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Skatt och ekonomi",
+   "vikt": 2,
+   "datum": "2026-12-17",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Jobbskatteavdrag från 67",
+   "titel": "Höjt jobbskatteavdrag för seniorer börjar ett år senare",
+   "text": "Åldersgränsen för det förhöjda jobbskatteavdraget höjs från 66 till 67 år vid årets början. Samma sak gäller det förhöjda grundavdraget. Du som är född 1960 får avdragen först 2028. Är du född 1959 eller tidigare påverkas du inte.",
+   "beror": "Du som är född 1960 eller senare och arbetar efter 66",
+   "lankar": [
+    {
+     "namn": "Riksdagens beslut FiU1",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01fiu1/"
+    },
+    {
+     "namn": "Företagarnas genomgång",
+     "url": "https://www.foretagarna.se/nyheter/riks/2026/december/nya-lagar-och-regler-fran-arsskiftet-20262027/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2172",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Skatt och ekonomi",
+   "vikt": 1,
+   "datum": "2026-12-17",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027, under hela 2027",
+   "kort": "Jordbruksdiesel",
+   "titel": "Lägre skatt på jordbruksdiesel förlängs under 2027",
+   "text": "Jord-, skogs- och vattenbruk får tillbaka hela koldioxidskatten på diesel i arbetsmaskiner och vissa båtar även nästa år. Personbilar, lastbilar och bussar omfattas inte.",
+   "beror": "Lantbrukare, skogsägare och vattenbruk",
+   "lankar": [
+    {
+     "namn": "Riksdagens beslut FiU1",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01fiu1/"
+    },
+    {
+     "namn": "Lagen om skatt på energi",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-1994-1776/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2163",
+   "land": "SE",
+   "typ": "Ny lag",
+   "amne": "Rätt och trygghet",
+   "vikt": 2,
+   "datum": "2026-12-17",
+   "galler": "2027-04-01",
+   "gallerText": "Från 1 april 2027, vissa delar redan 14 januari",
+   "kort": "Domstolarnas oberoende",
+   "titel": "Domstolarna blir mer självständiga från regeringen",
+   "text": "Domstolsverket blir Domstolsstyrelsen och leds av en egen styrelse. Regeringen blir bunden av Domarnämndens förslag när domare utses. En ny nämnd prövar om domare ska skiljas från sin tjänst, och Justitiekanslern slutar utöva tillsyn över domstolarna.",
+   "beror": "Domstolar, domare och regeringen",
+   "lankar": [
+    {
+     "namn": "SFS 2026:2163",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2163/"
+    },
+    {
+     "namn": "Riksdagens beslut JuU3",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01juu3/"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2846",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Handel och sanktioner",
+   "vikt": 3,
+   "datum": "2026-12-17",
+   "galler": "2026-12-18",
+   "gallerText": "Gäller sedan 17 och 18 december 2026",
+   "kort": "Sanktioner mot Ryssland",
+   "titel": "Nya sanktioner mot Ryssland",
+   "text": "81 personer och 80 organisationer läggs till på sanktionslistan. Importförbudet gäller nu även petroleumprodukter som tillverkats i andra länder av rysk eldningsolja eller vakuumgasolja. Fler fartyg i skuggflottan listas, fler varor får inte exporteras och fler varor får inte fraktas genom Ryssland.",
+   "beror": "Företag med handel, frakt, bank- eller försäkringskopplingar till Ryssland",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2846",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2846/oj/swe"
+    },
+    {
+     "namn": "(EU) 2026/2828",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2828/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2845",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Handel och sanktioner",
+   "vikt": 1,
+   "datum": "2026-12-17",
+   "galler": "2026-12-18",
+   "gallerText": "Gäller sedan 18 december 2026",
+   "kort": "Sanktioner mot Belarus",
+   "titel": "Skärpta sanktioner mot Belarus, även inom idrotten",
+   "text": "Fler varor får inte exporteras till Belarus eller fraktas genom landet. Belarusiska idrottare får bara tävla i EU som neutrala individer, inte för landet och inte i lag.",
+   "beror": "Exportföretag, speditörer och arrangörer av idrottstävlingar",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2845",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2845/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2761",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Livsmedel och kemikalier",
+   "vikt": 2,
+   "datum": "2026-12-17",
+   "galler": "2027-01-06",
+   "gallerText": "Från 6 januari 2027, med övergångsregler för varor som redan säljs",
+   "kort": "Senna i kosttillskott",
+   "titel": "Senna och två andra växter förbjuds i livsmedel",
+   "text": "Beredningar av senna, medicinalrabarber och bark av brakved eller cascara får inte längre användas i livsmedel om de innehåller hydroxiantracenderivat. Ämnena används i laxerande kosttillskott och te, och EU:s livsmedelsmyndighet kan inte utesluta att de skadar arvsmassan.",
+   "beror": "Du som köper kosttillskott, och företag som säljer dem",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2761",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2761/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2754",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Livsmedel och kemikalier",
+   "vikt": 2,
+   "datum": "2026-12-17",
+   "galler": "2027-01-06",
+   "gallerText": "Från 6 januari 2027, för vissa ämnen 1 februari",
+   "kort": "Farliga ämnen",
+   "titel": "Fler cancerframkallande ämnen får inte säljas till allmänheten",
+   "text": "Reach-reglerna uppdateras med ämnen som nyligen klassats som cancerframkallande, skadliga för arvsmassan eller skadliga för fortplantningen. De får inte säljas till privatpersoner, varken rena eller i blandningar över en viss halt. Fiskesänken av bly undantas och ska regleras separat.",
+   "beror": "Tillverkare, importörer och butiker som säljer kemiska produkter",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2754",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2754/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2737",
+   "land": "EU",
+   "typ": "Genomförandeförordning",
+   "amne": "Miljö och energi",
+   "vikt": 1,
+   "datum": "2026-12-16",
+   "galler": "2027-07-01",
+   "gallerText": "Från 1 juli 2027",
+   "kort": "Återvunnen plast",
+   "titel": "Gemensamma regler för när plastavfall slutar vara avfall",
+   "text": "EU bestämmer vilka krav återvunnen plast ska uppfylla för att få säljas som råvara i hela unionen. Det ska göra det enklare och billigare att handla med den.",
+   "beror": "Återvinningsföretag och plasttillverkare",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2737",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2737/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2727",
+   "land": "EU",
+   "typ": "EU-direktiv",
+   "amne": "Konsument och resor",
+   "vikt": 2,
+   "datum": "2026-12-16",
+   "galler": "2029-01-06",
+   "gallerText": "I svensk rätt senast 6 januari 2029",
+   "kort": "Hjälp på ambassader",
+   "titel": "Bättre hjälp från andra EU-länders ambassader",
+   "text": "Du som är i ett land där Sverige saknar ambassad har redan rätt till hjälp från andra EU-länders. Nu förtydligas reglerna, länderna ska förbereda sig tillsammans för kriser och de kan dela upp hjälpen mellan sig när många behöver den samtidigt.",
+   "beror": "EU-medborgare som reser eller bor utanför EU",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2727",
+     "url": "https://eur-lex.europa.eu/eli/dir/2026/2727/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2796",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Rätt och trygghet",
+   "vikt": 2,
+   "datum": "2026-12-15",
+   "galler": "2026-12-16",
+   "gallerText": "Gäller sedan 16 december 2026",
+   "kort": "Sanktioner mot smugglare",
+   "titel": "EU kan frysa tillgångar för människosmugglare och narkotikaligor",
+   "text": "Ett nytt sanktionssystem riktas mot organiserad människohandel, människosmuggling, narkotikahandel och vapenhandel från länder utanför EU. De som listas får sina tillgångar frysta, och ingen får ge dem pengar.",
+   "beror": "Banker, företag och de personer som listas",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2796",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2796/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2732",
+   "land": "EU",
+   "typ": "Genomförandeförordning",
+   "amne": "Livsmedel och kemikalier",
+   "vikt": 1,
+   "datum": "2026-12-15",
+   "galler": "2027-01-04",
+   "gallerText": "Från 4 januari 2027",
+   "kort": "NMN godkänt",
+   "titel": "NMN blir tillåtet i kosttillskott",
+   "text": "Ämnet beta-nikotinamidmononukleotid godkänns som nytt livsmedel. I fem år får bara det sökande företaget sälja det, om inte någon annan får ett eget godkännande. Ansökan gällde tillskott för vuxna, men inte gravida och ammande.",
+   "beror": "Du som köper kosttillskott, och företag som säljer dem",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2732",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2732/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2706",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Företag och arbete",
+   "vikt": 1,
+   "datum": "2026-12-11",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "IFRS-ändringar",
+   "titel": "Ändrade redovisningsregler för företag som följer IFRS",
+   "text": "EU antar ändringar i IAS 21 om valutakurser och följdändringar i IFRS 19 om dotterföretag.",
+   "beror": "Företag som redovisar enligt IFRS",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2706",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2706/oj/swe"
+    },
+    {
+     "namn": "(EU) 2026/2694",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2694/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2704",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Konsument och resor",
+   "vikt": 3,
+   "datum": "2026-12-10",
+   "galler": "2027-10-23",
+   "gallerText": "Från 23 oktober 2027",
+   "kort": "Resenärers rättigheter",
+   "titel": "Lättare att få pengarna tillbaka när resan bokats via en förmedlare",
+   "text": "Om ett inställt flyg är bokat via en resesajt ska du kunna få tillbaka hela priset, normalt även förmedlingsavgiften. Sajten måste före köpet berätta hur återbetalningen går till. Förordningen ändrar också reglerna för tåg, buss och båt.",
+   "beror": "Resenärer, resesajter, flygbolag och andra trafikföretag",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2704",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2704/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2697",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Företag och arbete",
+   "vikt": 2,
+   "datum": "2026-12-10",
+   "galler": "2027-03-10",
+   "gallerText": "Från 10 mars 2027",
+   "kort": "Utstationering",
+   "titel": "En gemensam EU-portal för att anmäla utstationerad personal",
+   "text": "Företag som skickar personal till ett annat EU-land ska kunna anmäla det på ett standardformulär i en flerspråkig portal. Varje land väljer själv om det vill använda portalen i stället för sitt eget system.",
+   "beror": "Företag som skickar anställda till andra EU-länder",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2697",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2697/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2695",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Livsmedel och kemikalier",
+   "vikt": 2,
+   "datum": "2026-12-09",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Mineralolja i mat",
+   "titel": "Mat får gränsvärden för ämnen från mineralolja",
+   "text": "EU sätter gränser för hur mycket aromatiska kolväten från mineralolja som mat får innehålla. Vissa av dem kan orsaka cancer, och de kan komma från till exempel smörjmedel i maskiner eller från förpackningar. För vissa livsmedel sänks gränserna i flera steg. Mat som redan säljs får säljas till och med bäst före-datum.",
+   "beror": "Alla som äter, och företag som tillverkar och säljer livsmedel",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2695",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2695/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2677",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Livsmedel och kemikalier",
+   "vikt": 2,
+   "datum": "2026-12-09",
+   "galler": "2026-12-29",
+   "gallerText": "Från 29 december 2026",
+   "kort": "Rött ris i kosttillskott",
+   "titel": "Monakoliner från rött ris förbjuds i kosttillskott",
+   "text": "Monakoliner från fermenterat rött ris får inte längre användas i livsmedel, inte heller i kosttillskott. EU:s livsmedelsmyndighet kunde inte fastställa någon säker mängd och varnar för allvarliga skador på muskler och lever. Varor som redan säljs får finnas kvar till och med den 29 december 2027.",
+   "beror": "Du som äter kosttillskott med rött ris, och företag som säljer dem",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2677",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2677/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2707",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Miljö och energi",
+   "vikt": 2,
+   "datum": "2026-12-08",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027, under hela 2027",
+   "kort": "Fiske i Östersjön",
+   "titel": "Så får du fiska torsk och lax i Östersjön 2027",
+   "text": "Fritidsfiske efter torsk är förbjudet i Östersjön. Lax får du fiska i två fall: en fettfeneklippt lax per dag, eller norr om latitud 59°30′ inom fyra sjömil från baslinjen under maj till augusti. Förordningen sätter också 2027 års kvoter för yrkesfisket. Sverige kan ha strängare regler.",
+   "beror": "Fritidsfiskare och yrkesfiskare i Östersjön",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2707",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2707/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2668",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Skatt och ekonomi",
+   "vikt": 1,
+   "datum": "2026-12-08",
+   "galler": "2026-12-28",
+   "gallerText": "Från 28 december 2026",
+   "kort": "Euroländernas budgetar",
+   "titel": "Övervakningen av euroländernas budgetar anpassas",
+   "text": "Två förordningar ändrar äldre regler så att de stämmer med EU:s nya ramverk för ländernas offentliga finanser från 2024.",
+   "beror": "Länder med euro, alltså inte Sverige direkt",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2668",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2668/oj/swe"
+    },
+    {
+     "namn": "(EU) 2026/2669",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2669/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2650",
+   "land": "EU",
+   "typ": "Genomförandeförordning",
+   "amne": "Handel och sanktioner",
+   "vikt": 2,
+   "datum": "2026-12-04",
+   "galler": "2026-12-05",
+   "gallerText": "Gäller sedan 5 december 2026",
+   "kort": "Tull på kinesiska däck",
+   "titel": "Extra tull på bildäck från Kina",
+   "text": "Nya däck till personbilar, lätta lastbilar och vissa bussar får en utjämningstull på cirka 24 procent, eftersom EU anser att tillverkarna får otillåtna subventioner.",
+   "beror": "Bilägare, däckhandlare och importörer",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2650",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2650/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2158",
+   "land": "SE",
+   "typ": "Ny lag",
+   "amne": "Skatt och ekonomi",
+   "vikt": 1,
+   "datum": "2026-12-03",
+   "galler": "",
+   "gallerText": "Den dag regeringen bestämmer",
+   "kort": "Skatteavtal Nederländerna",
+   "titel": "Nytt skatteavtal med Nederländerna",
+   "text": "Avtalet ska hindra både dubbelbeskattning och skatteflykt. Fler typer av andelar kan beskattas i det tidigare hemlandet i upp till tio år efter en flytt.",
+   "beror": "Personer och företag med inkomster i båda länderna",
+   "lankar": [
+    {
+     "namn": "SFS 2026:2158",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2158/"
+    },
+    {
+     "namn": "Riksdagens beslut SkU6",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01sku6/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2154",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Boende och byggande",
+   "vikt": 1,
+   "datum": "2026-12-03",
+   "galler": "2027-03-01",
+   "gallerText": "Från 1 mars 2027",
+   "kort": "Bygglov nära försvaret",
+   "titel": "Bygglovskrav nära militära områden förtydligas",
+   "text": "Särskilda krav på bygglov nära försvarets flygplatser och skjutfält gäller bara på platser som kan antas störas av buller därifrån.",
+   "beror": "Du som ska bygga nära ett militärt område, och kommuner",
+   "lankar": [
+    {
+     "namn": "Plan- och bygglagen, SFS 2026:2154",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2010-900/"
+    },
+    {
+     "namn": "Riksdagens beslut CU3",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01cu3/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2139",
+   "land": "SE",
+   "typ": "Ny lag",
+   "amne": "Beredskap och försvar",
+   "vikt": 2,
+   "datum": "2026-12-03",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Samhällsviktiga företag",
+   "titel": "Samhällsviktiga verksamheter får krav på motståndskraft",
+   "text": "Verksamheter som pekas ut inom bland annat energi, transporter, vård, vatten och livsmedel ska göra riskbedömningar, skydda sina anläggningar, kontrollera viss personal och rapportera incidenter. Den som bryter mot lagen kan få betala minst 5 000 kronor och, för privata företag, upp till 2 procent av omsättningen eller 10 miljoner euro. Lagen genomför EU:s CER-direktiv.",
+   "beror": "Företag och myndigheter som pekas ut som kritiska",
+   "lankar": [
+    {
+     "namn": "SFS 2026:2139",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2139/"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2649",
+   "land": "EU",
+   "typ": "EU-förordning och direktiv",
+   "amne": "Hälsa och läkemedel",
+   "vikt": 3,
+   "datum": "2026-12-03",
+   "galler": "2028-12-24",
+   "gallerText": "Från 24 december 2028, bristreglerna från 24 juni 2027",
+   "kort": "EU:s läkemedelsreform",
+   "titel": "EU gör om hela läkemedelslagstiftningen",
+   "text": "Nya läkemedel får åtta års skydd för sina data och därefter ett års marknadsskydd, som kan förlängas. Läkemedelsföretag måste ha planer för att förebygga brist, och de reglerna börjar gälla redan i juni 2027. Den som utvecklar viktiga nya antibiotika kan få ett extra skyddsår som går att sälja vidare.",
+   "beror": "Patienter, apotek, vården och läkemedelsföretag",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2648",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2648/oj/swe"
+    },
+    {
+     "namn": "(EU) 2026/2649",
+     "url": "https://eur-lex.europa.eu/eli/dir/2026/2649/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2653",
+   "land": "EU",
+   "typ": "EU-direktiv",
+   "amne": "Skatt och ekonomi",
+   "vikt": 1,
+   "datum": "2026-12-01",
+   "galler": "2026-12-21",
+   "gallerText": "Gäller sedan 21 december 2026, till och med 2030",
+   "kort": "Omvänd moms",
+   "titel": "Omvänd moms mot fusk får användas till och med 2030",
+   "text": "EU-länder får fortsätta låta köparen i stället för säljaren betala momsen på varor och tjänster där momsbedrägerier är vanliga. Möjligheten skulle annars ha upphört vid årsskiftet.",
+   "beror": "Företag i branscher med omvänd moms",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2653",
+     "url": "https://eur-lex.europa.eu/eli/dir/2026/2653/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2631",
+   "land": "EU",
+   "typ": "Genomförandeförordning",
+   "amne": "Livsmedel och kemikalier",
+   "vikt": 1,
+   "datum": "2026-11-30",
+   "galler": "2026-12-20",
+   "gallerText": "Gäller sedan 20 december 2026",
+   "kort": "Hälsingeostkaka",
+   "titel": "Hälsingeostkaka blir ett skyddat namn i EU",
+   "text": "Namnet förs in i EU:s register som skyddad geografisk beteckning. Bara ostkaka som följer den registrerade beskrivningen får säljas under namnet.",
+   "beror": "Ostkakstillverkare, butiker och ostkaksälskare",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2631",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2631/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2610",
+   "land": "EU",
+   "typ": "EU-direktiv",
+   "amne": "Miljö och energi",
+   "vikt": 1,
+   "datum": "2026-11-27",
+   "galler": "2028-01-01",
+   "gallerText": "I svensk rätt senast 31 december 2027",
+   "kort": "Vägavgifter för lastbilar",
+   "titel": "Tydligare regler om koldioxid i lastbilars vägavgifter",
+   "text": "Vägavgifter för tunga fordon ska bero på hur mycket koldioxid de släpper ut. Direktivet klargör när länderna måste börja skilja på nya fordonstyper, och ger dem minst tolv månader på sig.",
+   "beror": "Åkerier, bussbolag och vägavgiftssystem",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2610",
+     "url": "https://eur-lex.europa.eu/eli/dir/2026/2610/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2136",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Skatt och ekonomi",
+   "vikt": 2,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Skatt vid lång vistelse",
+   "titel": "Tydlig dagsgräns för när du blir skattskyldig i Sverige",
+   "text": "Stadigvarande vistelse får en definition: fler än 160 dagar under ett kalenderår, eller fler än 120 dagar två år i rad. Bara dagar då du också sover i Sverige räknas. Den som passerar gränsen ska normalt skatta här för alla sina inkomster, även från utlandet.",
+   "beror": "Utlandsboende som ofta är i Sverige",
+   "lankar": [
+    {
+     "namn": "Riksdagens beslut SkU4",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01sku4/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2134",
+   "land": "SE",
+   "typ": "Förordning",
+   "amne": "Skatt och ekonomi",
+   "vikt": 2,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027, under hela 2027",
+   "kort": "Ränta på studielån",
+   "titel": "Räntan på studielån blir 2,002 procent",
+   "text": "Regeringen har beslutat 2027 års räntor. Studielån får 2,002 procent och körkortslån 3,98 procent.",
+   "beror": "Du som har studielån eller körkortslån hos CSN",
+   "lankar": [
+    {
+     "namn": "SFS 2026:2134",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2134/"
+    },
+    {
+     "namn": "SFS 2026:2108",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2108/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2128",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Skatt och ekonomi",
+   "vikt": 1,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Kupongskatt",
+   "titel": "Uppgifter om kupongskatt kan lämnas digitalt",
+   "text": "Kupongbolag får lämna uppgifter om skatt på aktieutdelningar till utlandsboende elektroniskt till Skatteverket. Vissa formkrav på blanketter tas bort.",
+   "beror": "Aktiebolag och fonder med ägare utomlands",
+   "lankar": [
+    {
+     "namn": "Riksdagens beslut SkU5",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01sku5/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2121",
+   "land": "SE",
+   "typ": "Ny lag",
+   "amne": "Miljö och energi",
+   "vikt": 1,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Skydd av världshaven",
+   "titel": "Sverige ansluter sig till det globala havsavtalet",
+   "text": "Lagen genomför FN:s avtal om biologisk mångfald på internationellt vatten. Den gäller svenska medborgare, företag, fartyg och flygplan.",
+   "beror": "Rederier, forskare och företag som är verksamma till havs",
+   "lankar": [
+    {
+     "namn": "SFS 2026:2121",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-2121/"
+    },
+    {
+     "namn": "Riksdagens beslut MJU5",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01mju5/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-2120",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Skatt och ekonomi",
+   "vikt": 1,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Global minimiskatt",
+   "titel": "Enklare regler om global minimiskatt för stora koncerner",
+   "text": "Två nya förenklingsregler gäller när moderföretaget finns i ett land med ett godkänt eget system för minimibeskattning.",
+   "beror": "Stora internationella koncerner",
+   "lankar": [
+    {
+     "namn": "Riksdagens beslut SkU8",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01sku8/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-1987",
+   "land": "SE",
+   "typ": "Ny lag",
+   "amne": "Beredskap och försvar",
+   "vikt": 2,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027, tillsynen från 2029",
+   "kort": "Kommunernas beredskap",
+   "titel": "Kommuner och regioner måste förbereda sig för kris och krig",
+   "text": "De ska analysera risker, planera, öva och ha en bemannad krigsorganisation. Kommunerna ska ha särskilda samlingsplatser för invånarna, och allmänheten ska informeras under kriser. Lagen ersätter 2006 års lag om extraordinära händelser.",
+   "beror": "Kommuner, regioner och deras invånare",
+   "lankar": [
+    {
+     "namn": "SFS 2026:1987",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-1987/"
+    },
+    {
+     "namn": "Riksdagens beslut FöU5",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01föu5/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-1976",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Rätt och trygghet",
+   "vikt": 2,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Brott att nyttja exploaterade",
+   "titel": "Nytt brott: att utnyttja tjänster från exploaterade personer",
+   "text": "Den som använder en tjänst som utförs av någon som är utsatt för människohandel eller människoexploatering kan dömas för olaga nyttjande av tjänst. Straffet är fängelse i högst fyra år.",
+   "beror": "Privatpersoner och företag som köper tjänster",
+   "lankar": [
+    {
+     "namn": "Brottsbalken, SFS 2026:1976",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-1962-700/"
+    },
+    {
+     "namn": "Riksdagens beslut JuU9",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01juu9/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-1969",
+   "land": "SE",
+   "typ": "Ny lag",
+   "amne": "Konsument och resor",
+   "vikt": 3,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Produktansvar",
+   "titel": "Tillverkare får ansvar för skador av osäker programvara",
+   "text": "Den nya produktansvarslagen omfattar även fristående programvara, inte bara fysiska produkter. Du kan också få ersättning om privata data förstörs, och det blir lättare att bevisa sin sak. Om tillverkaren finns utanför EES kan fler företag bli ansvariga. Fri öppen källkod som inte är del av en näringsverksamhet undantas.",
+   "beror": "Konsumenter, tillverkare, importörer och programvaruföretag",
+   "lankar": [
+    {
+     "namn": "SFS 2026:1969",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-2026-1969/"
+    },
+    {
+     "namn": "Riksdagens beslut CU4",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01cu4/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-1964",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Hälsa och läkemedel",
+   "vikt": 3,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Ny abortlag",
+   "titel": "Medicinsk abort kan göras i hemmet",
+   "text": "Kravet på att abort ska ske på sjukhus tas bort, och barnmorskor kan handlägga medicinska aborter självständigt. Lagen slår tydligare fast rätten till abort till och med vecka 18 och att aborten ska erbjudas skyndsamt. Vårdgivaren måste erbjuda uppföljning och preventivmedelsrådgivning.",
+   "beror": "Gravida, barnmorskor, läkare och vårdgivare",
+   "lankar": [
+    {
+     "namn": "Abortlagen, SFS 2026:1964",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-1974-595/"
+    },
+    {
+     "namn": "Riksdagens beslut SoU3",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01sou3/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-1944",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Beredskap och försvar",
+   "vikt": 2,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Civilplikt",
+   "titel": "Arbetsgivare kan behöva lämna uppgifter om personalens kompetens",
+   "text": "Plikt- och prövningsverket får begära uppgifter om anställdas utbildning och kompetens från företag, kommuner och myndigheter. Syftet är att hitta personer som passar för civilplikt och värnplikt. Vissa viktiga betalningsföretag måste ha en bemannad krigsorganisation.",
+   "beror": "Arbetsgivare och personer med särskild kompetens",
+   "lankar": [
+    {
+     "namn": "Lagen om totalförsvarsplikt, SFS 2026:1944",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-1994-1809/"
+    }
+   ]
+  },
+  {
+   "id": "sfs-2026-1931",
+   "land": "SE",
+   "typ": "Lagändring",
+   "amne": "Boende och byggande",
+   "vikt": 3,
+   "datum": "2026-11-26",
+   "galler": "2027-01-01",
+   "gallerText": "Från 1 januari 2027",
+   "kort": "Bostadsrätt och brott",
+   "titel": "Du kan förlora bostadsrätten på grund av brott",
+   "text": "En bostadsrätt kan förverkas om den används för allvarlig eller upprepad brottslighet, eller om ägaren begår brott eller missköter sig så att närmiljön blir otrygg. Föreningar får också tydligare möjligheter att neka medlemskap på grund av brott. Motsvarande regler finns redan för hyresrätter.",
+   "beror": "Bostadsrättsägare, köpare och föreningar",
+   "lankar": [
+    {
+     "namn": "Bostadsrättslagen, SFS 2026:1931",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/_sfs-1991-614/"
+    },
+    {
+     "namn": "Riksdagens beslut CU2",
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_he01cu2/"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2593",
+   "land": "EU",
+   "typ": "EU-förordning",
+   "amne": "Livsmedel och kemikalier",
+   "vikt": 2,
+   "datum": "2026-11-26",
+   "galler": "2027-12-16",
+   "gallerText": "Från 16 december 2027",
+   "kort": "Kreosot",
+   "titel": "Kreosotbehandlat virke får nästan bara användas till slipers och stolpar",
+   "text": "Träskyddsmedlet kreosot är cancerframkallande. Behandlat trä får framöver bara användas som järnvägsslipers och el- eller telefonstolpar, i länder som tillåter det. Virke som redan sitter på plats får vara kvar. Allmänheten får inte återanvända gammalt kreosotvirke.",
+   "beror": "Järnväg, elnät och du som återanvänder gamla slipers",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2593",
+     "url": "https://eur-lex.europa.eu/eli/reg/2026/2593/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2055",
+   "land": "EU",
+   "typ": "Delegerat direktiv",
+   "amne": "Företag och arbete",
+   "vikt": 1,
+   "datum": "2026-11-26",
+   "galler": "2028-05-26",
+   "gallerText": "I nationell rätt senast 26 maj 2028",
+   "kort": "Fysioterapeuter i EU",
+   "titel": "Fysioterapeuter får lättare att jobba i andra EU-länder",
+   "text": "En gemensam utbildningsram gör att examina som uppfyller minimikraven erkänns automatiskt i andra medlemsländer. Länder kan undantas från ramen.",
+   "beror": "Fysioterapeuter, lärosäten och vårdgivare",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2055",
+     "url": "https://eur-lex.europa.eu/eli/dir_del/2026/2055/oj/swe"
+    }
+   ]
+  },
+  {
+   "id": "eu-2026-2614",
+   "land": "EU",
+   "typ": "Genomförandeförordning",
+   "amne": "Handel och sanktioner",
+   "vikt": 2,
+   "datum": "2026-11-24",
+   "galler": "2026-12-01",
+   "gallerText": "Gäller 1 december 2026 till 18 juni 2027",
+   "kort": "Kvoter på hybridbilar",
+   "titel": "EU begränsar importen av nya hybridbilar",
+   "text": "Tillfälliga kvoter gäller för nya hybridbilar från länder utanför EU, både laddbara och vanliga. När en kvot är slut får fler bilar inte importeras. Norge, Island, Liechtenstein, Ukraina och vissa utvecklingsländer undantas.",
+   "beror": "Bilköpare, bilhandlare och importörer",
+   "lankar": [
+    {
+     "namn": "(EU) 2026/2614",
+     "url": "https://eur-lex.europa.eu/eli/reg_impl/2026/2614/oj/swe"
+    }
+   ]
+  }
+ ]
+}
