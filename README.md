@@ -1,10 +1,18 @@
 # Nya lagar
 
-Ett urval av nya svenska lagar och EU-regler, kort förklarade på enkel svenska. `regler.json` uppdateras en gång i veckan och läses av en Android-app.
+Samtliga nya och ändrade svenska lagar och förordningar och samtliga nya EU-förordningar och EU-direktiv, kort förklarade på svenska och engelska. `regler.json` uppdateras en gång i veckan och läses av en Android-app.
+
+Listan omfattar de senaste 45 dagarna. Reglerna är uppdelade i nya och ändringar. De som berör flest har en längre förklaring.
+
+Inte med: myndigheters föreskrifter, EU-beslut och förslag som inte är antagna. Några SFS-nummer kan saknas en tid, eftersom riksdagen inte har lagt in dem än. De räknas upp i `status.sfsSaknas`.
 
 Sammanfattningarna är skrivna av Claude och är inte juridisk rådgivning. Varje post länkar till originalet hos riksdagen eller EU. Läs lagtexten innan du fattar ett viktigt beslut.
 
 - `regler.json`: listan
-- `hamta.py`: hämtar underlag från riksdagens öppna data, regeringens beslutslistor och EU:s publikationsbyrå
+- `hamta.py`: hämtar allt nytt från riksdagens öppna data och EU:s publikationsbyrå
 - `kolla.py`: kontrollerar listan innan den laddas upp
 - `UPPDATERA.md`: hur en uppdatering går till
+
+## In English
+
+All new and amended Swedish laws and ordinances and all new EU regulations and directives from the last 45 days, briefly explained in Swedish and English. The summaries are written by Claude and are not legal advice.
