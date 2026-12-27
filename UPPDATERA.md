@@ -53,6 +53,8 @@ Varje ny post behöver:
 
 En post med `vikt` 2 eller 3 behöver dessutom på båda språken: `kort`, `text` med två till fyra korta meningar, och `beror`.
 
+En post som har `beror` visas i appen som ett kort med hela förklaringen. Resten blir korta rader som läsaren fäller ut. Det är korten som läsaren tittar på först, så leta igenom hela `underlag.txt` efter regler som märks i vardagen: pengar, bostad, vård, resor, skatt, arbete, mat och rättigheter. Även en `vikt` 1 får gärna en hel förklaring om den är intressant för många. En vecka med färre än fem kort betyder oftast att något har missats.
+
 ## Fälten
 
 | Fält | Innehåll |

@@ -102,7 +102,7 @@ def kontrollera(data, gammal=None, idag=None):
         bada(vad, r, "beror", BEROR, kravs=not smal)
         bada(vad, r, "gallerText", GALLER)
         text(f"{vad}: kort", r.get("kort"), KORT)
-        if not smal:
+        if not smal or r.get("beror"):
             bada(vad, r, "kort", KORT)
         text(f"{vad}: officiell", r.get("officiell"), 1500)
         if OSKRIVEN.match(r.get("titel") or ""):

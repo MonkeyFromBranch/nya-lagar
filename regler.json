@@ -134,19 +134,20 @@
    "gallerText": "Från 1 februari 2027",
    "en": {
     "titel": "Support for Gotland residents' travel extended to the end of 2027",
-    "text": "People registered on Gotland get a reduction on flights and ferries to and from the mainland.",
-    "beror": "",
-    "gallerText": "From 1 February 2027"
+    "text": "People registered on Gotland can get 200 kronor off a ferry ticket to or from the mainland and 500 kronor off a flight. The support would otherwise have covered travel until 31 December 2026. It also covers travel in January, although the change takes effect in February.",
+    "beror": "People registered on Gotland, airlines and ferry companies",
+    "gallerText": "From 1 February 2027",
+    "kort": "Travel to Gotland"
    },
    "galler": "2027-02-01",
    "ungefar": true,
    "amne": "Konsument och resor",
-   "vikt": 1,
+   "vikt": 2,
    "grupp": "",
-   "kort": "Stödet för gotlänningars resor…",
+   "kort": "Resor till Gotland",
    "titel": "Stödet för gotlänningars resor förlängs till slutet av 2027",
-   "text": "Den som är folkbokförd på Gotland får avdrag på biljettpriset för flyg och båt till och från fastlandet.",
-   "beror": ""
+   "text": "Den som är folkbokförd på Gotland kan få 200 kronor i avdrag på båtbiljetten till eller från fastlandet och 500 kronor på flygbiljetten. Stödet skulle annars ha gällt resor till och med den 31 december 2026. Det gäller även resor i januari, trots att ändringen träder i kraft i februari.",
+   "beror": "Du som är folkbokförd på Gotland, flygbolag och rederier"
   },
   {
    "id": "sfs-2026-2241",
@@ -1505,18 +1506,19 @@
    "gallerText": "Från 20 januari 2027",
    "en": {
     "titel": "More rural pharmacies can get grants",
-    "text": "The pharmacy must be more than 10 kilometres from the nearest other one. The limit used to be 20 kilometres.",
-    "beror": "",
-    "gallerText": "From 20 January 2027"
+    "text": "A pharmacy can get a grant if it is more than 10 kilometres from the nearest other pharmacy. The limit used to be 20 kilometres. It must also have sold medicines for between 1 and 15 million kronor during the year. The aim is that people can get medicines throughout the country.",
+    "beror": "People in rural areas, and small pharmacies",
+    "gallerText": "From 20 January 2027",
+    "kort": "Rural pharmacies"
    },
    "galler": "2027-01-20",
    "amne": "Hälsa och läkemedel",
-   "vikt": 1,
+   "vikt": 2,
    "grupp": "",
-   "kort": "Fler apotek på landsbygden kan…",
+   "kort": "Apotek på landsbygden",
    "titel": "Fler apotek på landsbygden kan få bidrag",
-   "text": "Apoteket ska ligga mer än 10 kilometer från närmaste andra apotek. Förut var gränsen 20 kilometer.",
-   "beror": ""
+   "text": "Ett apotek kan få bidrag om det ligger mer än 10 kilometer från närmaste andra apotek. Förut var gränsen 20 kilometer. Apoteket ska också ha sålt läkemedel för mellan 1 och 15 miljoner kronor under året. Målet är att det ska gå att få tag i läkemedel i hela landet.",
+   "beror": "Du som bor på landsbygden, och små apotek"
   },
   {
    "id": "sfs-2026-2204",
@@ -6689,18 +6691,19 @@
    "gallerText": "Från 5 januari 2027",
    "en": {
     "titel": "The rules on road signs are updated",
-    "text": "Among other things, who may put up different signs and how the warning signs are described.",
-    "beror": "",
-    "gallerText": "From 5 January 2027"
+    "text": "The lists of warning signs and direction signs are updated, and the rules on who may put up different signs change. Older signs that do not follow the new rules may stay, until 12 November 2041 at the latest.",
+    "beror": "Road users, municipalities and others that put up road signs",
+    "gallerText": "From 5 January 2027",
+    "kort": "Road signs"
    },
    "galler": "2027-01-05",
    "amne": "Konsument och resor",
-   "vikt": 1,
+   "vikt": 2,
    "grupp": "",
-   "kort": "Reglerna om vägmärken uppdateras",
+   "kort": "Vägmärken",
    "titel": "Reglerna om vägmärken uppdateras",
-   "text": "Bland annat ändras vem som får sätta upp olika märken och hur varningsmärkena beskrivs.",
-   "beror": ""
+   "text": "Listorna över varningsmärken och anvisningsmärken uppdateras, och reglerna om vem som får sätta upp olika märken ändras. Äldre skyltar som inte följer de nya reglerna får sitta kvar, som längst till den 12 november 2041.",
+   "beror": "Trafikanter, kommuner och andra som sätter upp vägmärken"
   },
   {
    "id": "sfs-2026-2155",
