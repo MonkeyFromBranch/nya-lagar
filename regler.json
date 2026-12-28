@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "status": {
-  "uppdaterad": "2026-12-27",
+  "uppdaterad": "2026-12-28",
   "veckaRubrik": "Elstöd till hushållen och en klar budget för 2027",
-  "veckaText": "Hushåll får elstöd för oktober till december utan att ansöka, men förordningen börjar gälla först i februari. Riksdagen har avslutat budgetarbetet för 2027. Små företag slipper till och med 2031 kravet på ombud för förpackningar i andra EU-länder.",
+  "veckaText": "Hushåll får elstöd för oktober till december utan att ansöka, men förordningen börjar gälla först den 2 februari 2027. Riksdagen har avslutat budgetarbetet för 2027. Små företag slipper till och med 2031 kravet på ombud för förpackningar i andra EU-länder. Stödet för gotlänningars resor förlängs till slutet av 2027.",
   "manadRubrik": "Nya regler om abort, bostadsrätt och osäker programvara vid nyår",
   "manadText": "Mycket börjar gälla den 1 januari: abort kan göras i hemmet, brott kan kosta dig bostadsrätten och tillverkare får ansvar för skador av osäker programvara. EU har antagit sin stora läkemedelsreform och stärkt resenärers rätt till återbetalning, men de reglerna dröjer.",
   "euAntalVecka": 17,
-  "euAntalManad": 130,
+  "euAntalManad": 126,
   "sfsFran": "2026:1922",
   "euFran": "2026-11-24",
   "sfsSaknas": [
@@ -18,7 +18,7 @@
   "sfsTill": "2026:2245",
   "en": {
    "veckaRubrik": "Electricity support for households and a settled 2027 budget",
-   "veckaText": "Households get electricity support for October to December without applying, but the ordinance takes effect only in February. The Riksdag has finished its work on the 2027 budget. Until the end of 2031, small companies do not need a packaging representative in other EU countries.",
+   "veckaText": "Households get electricity support for October to December without applying, but the ordinance takes effect only on 2 February 2027. The Riksdag has finished its work on the 2027 budget. Until the end of 2031, small companies do not need a packaging representative in other EU countries. Travel support for Gotland residents is extended to the end of 2027.",
    "manadRubrik": "New rules on abortion, co-op flats and unsafe software from the new year",
    "manadText": "Much takes effect on 1 January: abortion can be done at home, crime can cost you your co-op flat, and manufacturers become liable for harm from unsafe software. The EU has adopted its major medicines reform and strengthened travellers' right to refunds, but those rules will take longer."
   }
